@@ -2,7 +2,7 @@
 
 > // mcp_experiments
 
-Earlier MCP integration work for RefHub.
+Earlier MCP integration work for refhub.
 
 This repo is currently a minimal experimental surface. Before adding new MCP behavior, confirm whether the work belongs here or in the maintained agent/automation lane:
 
